@@ -82,8 +82,8 @@
 ### `LIVE_TELEMETRY`
 
 <div align="center">
-  <img height="162em" src="https://github-readme-stats.vercel.app/api?username=ayushpatil5408&show_icons=true&bg_color=090D16&border_color=1E293B&title_color=00F0FF&icon_color=00F0FF&text_color=94A3B8" />
-  <img height="162em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpatil5408&layout=compact&bg_color=090D16&border_color=1E293B&title_color=00F0FF&text_color=94A3B8" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayushpatil5408&theme=tokyonight" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayushpatil5408&theme=tokyonight" />
 </div>
 
 <br/>
